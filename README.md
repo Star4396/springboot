@@ -1,6 +1,6 @@
-# 后端代码
+# 三维模型智能管理平台——后端部分
 
-欢迎来到我个人项目的后端实现！查看前端代码请访问
+欢迎来到我个人项目的后端实现！前端代码请访问：
 ```
 https://github.com/Star4396/MyProject
 ```
@@ -31,7 +31,7 @@ git clone https://github.com/Star4396/springboot.git
 你的路径/
 ├── MyProject       # 前端代码
 ├── springboot      # 后端代码
-│   ├── files/      # 文件上传存储路径, 可自行新建
+│   ├── files/      # 文件上传存储路径, 自行新建, 可修改为其他名称
 │   ├── src/        
 │   ├── target/ 
 │   ├── .gitignore
