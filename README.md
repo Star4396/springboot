@@ -1,9 +1,6 @@
 # 三维模型智能管理平台——后端部分
 
-欢迎来到我个人项目的后端实现！前端代码请访问：
-```
-https://github.com/Star4396/MyProject
-```
+欢迎来到我个人项目的后端实现！前端代码请[点击这里](https://github.com/Star4396/MyProject)
 
 ## 注意事项
 
