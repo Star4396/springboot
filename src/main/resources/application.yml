@@ -1,0 +1,28 @@
+server:
+  port: 9090
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 1597346
+    url: jdbc:mysql://localhost:3306/model
+  servlet:
+    multipart:
+      max-file-size: 30MB       # 单个文件最大
+      max-request-size: 30MB    # 单个请求体最大
+      enabled: true             # 开启上传
+        
+file:
+  upload: 
+    path: D:/code/full_stack/Star/springboot/files/
+  download:
+    prefix: http://localhost:9090/files/download/
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    # 开启控制台打印
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 自动下划线转驼峰
+    map-underscore-to-camel-case: true
